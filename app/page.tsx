@@ -107,32 +107,6 @@ export default function Page() {
         </dl>
       </div>
 
-      <div className="mb-12">
-        <h2 className="mb-4 text-lg font-semibold tracking-tight">
-          Education
-        </h2>
-        <div className="space-y-3 text-sm">
-          {education.map((edu) => (
-            <div
-              key={`${edu.institution}-${edu.period}`}
-              className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-0.5"
-            >
-              <div>
-                <span className="font-medium text-neutral-900 dark:text-neutral-100">
-                  {edu.institution}
-                </span>
-                <p className="text-neutral-700 dark:text-neutral-300">
-                  {edu.degree}
-                </p>
-              </div>
-              <span className="text-xs text-neutral-500 dark:text-neutral-400 tabular-nums shrink-0">
-                {edu.period}
-              </span>
-            </div>
-          ))}
-        </div>
-      </div>
-
       <div className="mb-10">
         <p className="mb-3 text-neutral-700 dark:text-neutral-300">
           Some of my favorite writing includes:
