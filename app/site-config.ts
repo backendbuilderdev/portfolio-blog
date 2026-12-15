@@ -27,10 +27,10 @@ export const author = {
 }
 
 export const social = {
-  github: 'https://github.com/backendbuilder',
+  github: 'https://github.com/backendbuilderdev',
   linkedin: 'https://www.linkedin.com/in/backendbuilder/',
   twitter: 'https://x.com/backend_builder',
-  medium: null as string | null,
+  medium: "https://medium.com/@backendbuilder",
 }
 
 export const experience = [
